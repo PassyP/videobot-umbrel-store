@@ -11,7 +11,7 @@ services:
 
   app:
     # Digest pinning: the release workflow fills in the owner of the image name and the sha256 (multi-arch index digest).
-    image: ghcr.io/passyp/videobot:0.1.12@sha256:5a619305838381b05a3f3edaee27a5d986dd30ed73d799da7515ee385acd19bc
+    image: ghcr.io/passyp/videobot:0.1.13@sha256:d2d573cc38e4cb7a0e5349fe4d4914aed68afd89d67eb060ccf651159806ad07
     user: "1000:1000"
     init: true
     restart: on-failure
